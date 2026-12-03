@@ -371,8 +371,9 @@ function HeroSection() {
 function PartnersStrip() {
   const { t } = useLanguage();
   const partners = [
-    { icon: 'auto_awesome', name: 'Selvy', color: T.onSurface },
-    { icon: 'construction', name: 'Bricona', color: T.primary },
+    { icon: 'auto_awesome', name: 'Signly', color: T.onSurface },
+    // { icon: 'auto_awesome', name: 'Selvy', color: T.onSurface },
+    // { icon: 'construction', name: 'Bricona', color: T.primary },
   ];
   return (
     <section className="w-full py-8" style={{ background: T.surfaceContainerLow, boxShadow: 'inset 0 2px 8px rgba(0,0,0,0.04)' }}>
@@ -1231,9 +1232,9 @@ export default function Home() {
         <PartnersStrip />
         <ProjectsSection />
         <ExpertiseSection />
-        <SolutionsSection />
+        {/* <SolutionsSection /> */}
         <ModelSection />
-        <ProductsSection />
+        {/* <ProductsSection /> */}
         <ExigenceSection />
         <PerspectivesSection />
         <StatementSection />
