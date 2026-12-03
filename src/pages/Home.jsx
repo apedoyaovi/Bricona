@@ -396,6 +396,53 @@ function PartnersStrip() {
   );
 }
 
+/* ─── SIGNLY SECTION ─── */
+function SignlySection() {
+  const { t } = useLanguage();
+  return (
+    <section className="w-full py-24" style={{ background: T.surfaceContainerLow }}>
+      <div className="max-w-screen-xl mx-auto px-4 lg:px-8">
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
+          <div>
+            <p style={{ fontFamily: fonts.inter, fontSize: '13px', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: T.yellowDeep, marginBottom: '16px' }}>
+              {t('Nos plateformes numériques', 'Our digital platforms')}
+            </p>
+            <h2 style={{ fontFamily: fonts.jakarta, fontSize: 'clamp(1.5rem, 3vw, 2.5rem)', fontWeight: 600, lineHeight: 1.3, color: '#0B1D33', margin: '0 0 16px', maxWidth: '32ch' }}>
+              {t('SIGNLY — Signature électronique', 'SIGNLY — Electronic signature')}
+            </h2>
+            <p style={{ fontFamily: fonts.inter, fontSize: '1.125rem', lineHeight: '1.75', color: '#374151', margin: '0 0 24px', maxWidth: '32ch' }}>
+              {t('Une plateforme de signature électronique simple, sécurisée et conforme pour signer vos documents en ligne.', 'A simple, secure and compliant electronic signature platform to sign your documents online.')}
+            </p>
+            <a
+              href="https://signly-pied.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 border px-7 py-4 font-medium transition-all duration-200"
+              style={{ borderColor: T.yellowDeep, color: T.yellowDeep, fontFamily: fonts.inter, fontSize: '14px', textDecoration: 'none' }}
+              onMouseEnter={e => { e.currentTarget.style.borderColor = T.amberContrast; e.currentTarget.style.color = T.amberContrast; }}
+              onMouseLeave={e => { e.currentTarget.style.borderColor = T.yellowDeep; e.currentTarget.style.color = T.yellowDeep; }}
+            >
+              {t('Accéder à Signly', 'Access Signly')}
+              <span className="transition-transform group-hover:translate-x-1">→</span>
+            </a>
+          </div>
+          <div className="relative overflow-hidden border rounded-xl aspect-video" style={{ borderColor: 'rgba(55,65,81,0.2)' }}>
+            <img
+              src="/Signly.png"
+              alt="Signly plateforme"
+              loading="lazy"
+              className="w-full h-full object-cover opacity-60"
+            />
+            <div className="absolute inset-0 flex items-center justify-center" style={{ background: 'rgba(4,15,35,0.5)' }}>
+              <span className="material-symbols-outlined" style={{ fontSize: '64px', color: '#ffffff', opacity: 0.8 }}>signature</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 /* ─── PROJECTS SECTION ─── */
 function ProjectsSection() {
   const { t } = useLanguage();
@@ -1232,6 +1279,7 @@ export default function Home() {
         <PartnersStrip />
         <ProjectsSection />
         <ExpertiseSection />
+        <SignlySection />
         {/* <SolutionsSection /> */}
         <ModelSection />
         {/* <ProductsSection /> */}

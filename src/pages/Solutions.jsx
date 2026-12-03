@@ -85,6 +85,41 @@ export default function Solutions() {
           </div>
           <div className="grid gap-12 md:grid-cols-2 md:items-center">
             <div>
+              <h2 style={{ fontFamily: fonts.jakarta, fontSize: '2.5rem', fontWeight: 700, color: '#0B1D33', lineHeight: 1.1, margin: '16px 0' }}>SIGNLY</h2>
+              <p style={{ fontFamily: fonts.inter, fontSize: '1.125rem', fontWeight: 500, color: T.yellow, marginTop: '12px' }}>
+                {t('Signature électronique simple et sécurisée.', 'Simple and secure electronic signature.')}
+              </p>
+              <p style={{ fontFamily: fonts.inter, fontSize: '1.125rem', lineHeight: '1.75', color: '#374151', marginTop: '24px' }}>
+                {t('SIGNLY est une plateforme de signature électronique conçue pour signer vos documents en ligne, en toute conformité et simplicité.', 'SIGNLY is an electronic signature platform designed to sign your documents online, in full compliance and simplicity.')}
+              </p>
+              <div className="mt-8">
+                <a
+                  href="https://signly-pied.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-3 border px-7 py-4 font-medium text-sm transition-all duration-200"
+                  style={{ borderColor: T.yellowDeep, color: T.yellowDeep }}
+                  onMouseEnter={e => { e.currentTarget.style.borderColor = T.amberContrast; e.currentTarget.style.color = T.amberContrast; }}
+                  onMouseLeave={e => { e.currentTarget.style.borderColor = T.yellowDeep; e.currentTarget.style.color = T.yellowDeep; }}
+                >
+                  {t('Accéder à SIGNLY', 'Access SIGNLY')}
+                  <span className="transition-transform group-hover:translate-x-1">→</span>
+                </a>
+              </div>
+            </div>
+            <div className="relative overflow-hidden border aspect-video" style={{ borderColor: 'rgba(55,65,81,0.2)' }}>
+              <img
+                src="/Signly.png"
+                alt="SIGNLY plateforme"
+                loading="lazy"
+                className="w-full h-full object-contain opacity-60"
+                style={{ background: '#0A0D14' }}
+              />
+            </div>
+          </div>
+          {/* BRICONA (caché temporairement — à réafficher plus tard)
+          <div className="grid gap-12 md:grid-cols-2 md:items-center mt-12">
+            <div>
               <h2 style={{ fontFamily: fonts.jakarta, fontSize: '2.5rem', fontWeight: 700, color: '#0B1D33', lineHeight: 1.1, margin: '16px 0' }}>BRICONA</h2>
               <p style={{ fontFamily: fonts.inter, fontSize: '1.125rem', fontWeight: 500, color: T.yellow, marginTop: '12px' }}>
                 {t('La plateforme numérique dédiée au secteur du BTP.', 'The digital platform built for the construction industry.')}
@@ -136,6 +171,7 @@ export default function Solutions() {
               </div>
             </div>
           </div>
+          */}
         </div>
       </section>
 
